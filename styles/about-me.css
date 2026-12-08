@@ -76,6 +76,10 @@ main img {
     height: 320px;
 }
 
+p {
+    font-size: 1.8em;
+}
+
 footer {
     background-color: var(--primary-color);
     height: 200px;
